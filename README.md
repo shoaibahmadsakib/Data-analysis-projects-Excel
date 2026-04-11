@@ -1,8 +1,3 @@
-To make your GitHub README stand out, you should combine your technical skills with a visual layout that highlights the **impact** of your data analysis.
-
-Since GitHub uses Markdown, you can use the structure below to create a professional, "portfolio-ready" presentation for your repository.
-
------
 
 # 🚀 E-commerce Sales & Customer Insights Dashboard
 
